@@ -35,6 +35,12 @@ The notebooks in `project2/notebooks/` train and improve a CNN for the **FER2013
 - `visualize_agent.py` — replay a learned agent
 - `results/` — best weight vectors (`best_agent.txt`) and fitness-evolution curves
 
-## Reports
+## 📊 Results
 
-`*/reports/` contains the per-project report documents.
+**GA Tetris agent** — fitness evolution across generations (runs 1–3, run 1 shown; ):
+
+![GA Tetris fitness evolution](project3/results/1.fitness_evolution.png)
+
+## Homeworks
+
+The course's written homework assignments (HW1–3) with the official solutions, in addition to the three projects.
